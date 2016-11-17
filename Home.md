@@ -35,7 +35,7 @@ Room 4-1 : **"Final Room"**
 
 **inventory**: Shows your items.
 
-**take <item> **: Take one item of the room.
+**take <item>**: Take one item of the room.
 
 **drop <item>** : Drop one item of your inventory.
 
